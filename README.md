@@ -5,6 +5,8 @@
 ![SQL Server](https://img.shields.io/badge/SQL_Server-EF_Core-CC2927?logo=microsoftsqlserver&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-S3_%26_Rekognition-FF9900?logo=amazonaws&logoColor=white)
 
+- [Demo](https://drive.google.com/drive/folders/15vWHsF9Ga7HLUsLbGDRxVqyx1zURy07l)
+
 **لقاء** is an Arabic-first social-impact platform that helps communities in Egypt reconnect missing people with their families. This repository contains the **.NET 10 REST API**: authentication and permissions, case management, AI face matching, file storage, real-time chat and notifications, donations, reporting, audit logging, and background jobs.
 
 The Angular SPA is maintained in a **separate repository**. This API is independently runnable and exposes the REST and SignalR contracts it consumes.
